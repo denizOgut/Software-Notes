@@ -1826,8 +1826,7 @@ The `ApplicationRunner` interface in Spring is a functional interface with a `ru
 
 Spring looks for properties at runtime in the following order:
 
-1. **Command Line Arguments**: Properties specified through the command line.
-   ```bash
+1. **Command Line Arguments**: Properties specified through the command line. ```bash
    java -jar your-application.jar --property=value
 ```
 
@@ -1967,7 +1966,7 @@ The following matches all the methods in beans whose names ending with _Manager
 
 Use `'||'` sign to combine both expressions.
 
- ```java
+```java
  bean(*Manager) || bean(*DAO) 
 ```
 ## Example Codes 

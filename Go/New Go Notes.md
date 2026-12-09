@@ -484,8 +484,8 @@ Dot imports can make programs hard to read and **generally should be avoided**.
 
 The **`init()` function** serves as a unique package initializer in the Go language. An `init()` function is package-scoped, and we can use it to set up our application state before entering into the `main()` function. It is invoked sequentially in a single `Goroutine`, along with other global variable initializations.
 
-- The `init` function doesn’t take any arguments.
-- The `init` function doesn’t return any results.
+- ==The `init` function doesn’t take any arguments.==
+- ==The `init` function doesn’t return any results.==
 
 ```go
 package main
@@ -504,8 +504,8 @@ We can define multiple `init()` functions in Go. We can even have multiple `i
 ### Package visibility (exported/unexported)
 
 - All identifiers defined within a package are visible throughout that package.
-- When importing a package you can access only its **exported** identifiers.
-- An identifier is exported if it begins with a **capital letter**.
+- ==When importing a package you can access only its **exported** identifiers.==
+- ==An identifier is exported if it begins with a **capital letter**.==
 
 ```go
 
